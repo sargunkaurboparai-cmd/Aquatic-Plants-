@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Contact - Aquatic Plants</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="top-bar">
+    <div class="logo-box">
+      <img src="logo.png" alt="Logo">
+    </div>
+    <div class="menu">
+      <a href="index.html">Home</a>
+      <a href="info1.html">Aquarium Plants</a>
+      <a href="info2.html">About</a>
+      <a href="references.html">References</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </div>
+
+  <div class="main-box">
+    <h1 style="font-size: 38px; font-weight: normal; margin-bottom: 5px;">Contact</h1>
+    <p style="margin-top: 0px;">Have questions about aquatic plants? Send us a message.</p>
+    <br>
+
+    <form>
+      Name:<br>
+      <input type="text" id="username"><br>
+
+      Email:<br>
+      <input type="text" id="useremail"><br>
+
+      Message:<br>
+      <textarea id="usermessage"></textarea><br>
+
+      <button type="button" class="blue-button" onclick="showAlert()">Send</button>
+    </form>
+  </div>
+
+  <div class="bottom-bar">
+    <div class="bottom-logo">
+      <img src="logo.png" alt="Logo">
+      <p>AQUATIC PLANTS</p>
+    </div>
+  </div>
+
+  <script>
+    function showAlert() {
+      var name = document.getElementById("username").value;
+      alert("Thank you " + name + "! Your message was sent.");
+    }
+  </script>
+
+</body>
+</html>
