@@ -1,0 +1,172 @@
+body {
+  margin: 0px;
+  padding: 0px;
+  font-family: Arial, sans-serif;
+  background-color: #B7E5CA;
+  color: #1F2421;
+}
+
+/* Top Green Bar */
+.top-bar {
+  background-color: #1E4D32;
+  height: 80px;
+  width: 100%;
+}
+
+.logo-box {
+  background-color: #FFFFFF;
+  width: 120px;
+  height: 80px;
+  float: left;
+  text-align: center;
+}
+
+.logo-box img {
+  width: 55px;
+  height: 55px;
+  margin-top: 12px;
+}
+
+.menu {
+  float: right;
+  margin-top: 30px;
+  margin-right: 40px;
+}
+
+.menu a {
+  color: #FFFFFF;
+  text-decoration: none;
+  margin-left: 25px;
+  font-size: 14px;
+}
+
+/* Main Page Box */
+.main-box {
+  width: 900px;
+  margin-left: auto;
+  margin-right: auto;
+  margin-top: 60px;
+  margin-bottom: 80px;
+}
+
+/* Home Page Boxes */
+.left-side {
+  width: 420px;
+  float: left;
+  margin-top: 60px;
+}
+
+.right-side {
+  width: 440px;
+  float: right;
+  background-color: #FFFFFF;
+  padding: 25px;
+  border: 1px solid #CCCCCC;
+}
+
+.card-text {
+  width: 230px;
+  float: left;
+}
+
+.card-pic {
+  width: 160px;
+  float: right;
+  text-align: center;
+}
+
+.card-pic img {
+  width: 150px;
+}
+
+/* White Plant Boxes on Page 2 */
+.white-row {
+  background-color: #FFFFFF;
+  padding: 20px;
+  margin-bottom: 20px;
+  border: 1px solid #CCCCCC;
+  height: 90px;
+}
+
+.white-row img {
+  width: 80px;
+  height: 80px;
+  float: left;
+  margin-right: 20px;
+}
+
+.row-text {
+  float: left;
+  width: 720px;
+}
+
+/* Center White Image Box on Page 3 */
+.small-white-box {
+  background-color: #FFFFFF;
+  width: 240px;
+  padding: 15px;
+  margin-left: auto;
+  margin-right: auto;
+  margin-top: 30px;
+  text-align: center;
+}
+
+.small-white-box img {
+  width: 210px;
+}
+
+/* Contact Page Form */
+input {
+  width: 600px;
+  height: 30px;
+  margin-top: 5px;
+  margin-bottom: 15px;
+  border: 1px solid #333333;
+  padding: 5px;
+}
+
+textarea {
+  width: 600px;
+  height: 120px;
+  margin-top: 5px;
+  margin-bottom: 15px;
+  border: 1px solid #333333;
+  padding: 5px;
+  font-family: Arial, sans-serif;
+}
+
+.blue-button {
+  width: 612px;
+  height: 35px;
+  background-color: #7FA8C9;
+  border: 1px solid #333333;
+  font-size: 14px;
+}
+
+/* Bottom Green Bar */
+.bottom-bar {
+  background-color: #1E4D32;
+  height: 130px;
+  width: 100%;
+  clear: both;
+}
+
+.bottom-logo {
+  background-color: #F4F7F5;
+  width: 260px;
+  height: 130px;
+  float: left;
+  text-align: center;
+}
+
+.bottom-logo img {
+  width: 60px;
+  height: 60px;
+  margin-top: 20px;
+}
+
+.bottom-logo p {
+  font-size: 12px;
+  font-weight: bold;
+  margin-top: 5px;
+}
